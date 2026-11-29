@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Van Michael Lopez: embedded systems and full-stack projects.">
+  <title>Van Michael Lopez | Portfolio</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="#about">Van Michael Lopez</a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#capstone">CIT 240</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light or dark theme"><span class="material-symbols-outlined">dark_mode</span></button>
+        <button id="nav-toggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span class="material-symbols-outlined">menu</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- About / Hero -->
+    <section id="about" class="hero">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-photo">
+          <div class="photo-ring"><img src="assets/profile-pic.jpg" alt="Portrait of Van Michael Lopez" width="256" height="256"></div>
+          <span class="pill"><i class="dot"></i>CIT 240: Open Source Programming Capstone</span>
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow light">01 / Portfolio &amp; Engineering Profile</p>
+          <h1>Van Michael Lopez</h1>
+          <p class="title">Open Source Developer &amp; Embedded Systems Engineer</p>
+          <p class="lead">I build reliable full-stack applications and resource-constrained embedded hardware. I care about open-source collaboration, clean architecture, and connecting physical sensors to modern cloud back ends. I'm finishing my CIT 240 capstone and looking for software or firmware roles.</p>
+          <div class="btn-row">
+            <a class="btn amber" href="https://github.com/zMicky" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">code</span>GitHub Profile</a>
+            <a class="btn white" href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">work</span>LinkedIn</a>
+            <a class="btn ghost" href="#projects">Explore projects<span class="material-symbols-outlined bounce">arrow_downward</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section lowest">
+      <div class="wrap">
+        <header class="head reveal">
+          <div><p class="eyebrow">02 / Technical Skills Matrix</p><h2>Core stack &amp; tooling</h2></div>
+          <p class="sub">A balanced foundation across microcontroller firmware, cross-platform mobile interfaces, and relational cloud databases.</p>
+        </header>
+        <div class="skill-grid">
+          <article class="skill reveal">
+            <span class="ico material-symbols-outlined">terminal</span>
+            <h3>Languages</h3>
+            <ul class="tags"><li>C++</li><li>JavaScript</li><li>Dart</li><li>SQL</li><li>HTML / CSS</li></ul>
+            <p>Firmware and full-stack application logic</p>
+          </article>
+          <article class="skill reveal">
+            <span class="ico material-symbols-outlined">memory</span>
+            <h3>Hardware</h3>
+            <ul class="tags"><li>Arduino</li><li>ESP32</li><li>PlatformIO</li><li>Water Quality Sensor</li></ul>
+            <p>Sensor calibration and microcontroller I/O</p>
+          </article>
+          <article class="skill reveal">
+            <span class="ico material-symbols-outlined">database</span>
+            <h3>Frameworks &amp; Data</h3>
+            <ul class="tags"><li>Flutter</li><li>Supabase</li><li>OAuth 2.0</li><li>PostgreSQL</li></ul>
+            <p>Auth flows, data sync and UI</p>
+          </article>
+          <article class="skill reveal">
+            <span class="ico material-symbols-outlined">build</span>
+            <h3>Tools</h3>
+            <ul class="tags"><li>Git &amp; GitHub</li><li>VS Code</li></ul>
+            <p>Version control and open-source workflows</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section low">
+      <div class="wrap">
+        <header class="head reveal">
+          <div><p class="eyebrow">03 / Featured Projects</p><h2>Selected engineering work</h2></div>
+          <div class="filters" role="group" aria-label="Filter projects by category">
+            <button class="filter active" data-filter="all" type="button" aria-pressed="true">All (4)</button>
+            <button class="filter" data-filter="embedded" type="button" aria-pressed="false">Embedded</button>
+            <button class="filter" data-filter="software" type="button" aria-pressed="false">Software</button>
+          </div>
+        </header>
+        <div class="cards" id="projects-grid">
+          <article class="card reveal" data-category="embedded">
+            <div class="thumb"><img src="assets/project1.png" alt="Water quality monitor prototype" loading="lazy"><span class="chip">Embedded</span></div>
+            <div class="card-body">
+              <h3>Water Quality Monitoring Device</h3>
+              <p>Microcontroller-based station that verifies plastic bottle deposits with ultrasonic and inductive sensors, then unlocks timed charging.</p>
+              <ul class="tags"><li>Arduino</li><li>PlatformIO</li><li>C++</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/YOUR-USERNAME/water-quality-monitor" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">code</span>GitHub Source</a>
+                <a class="muted" href="https://YOUR-USERNAME.github.io/water-quality-monitor" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">open_in_new</span>Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-category="software">
+            <div class="thumb phone"><img src="assets/catfish-login.png" alt="Wonder Pets app sign-in screen" loading="lazy"><span class="chip">Software</span></div>
+            <div class="card-body">
+              <h3>Wonder Pets: Mobile App for Catfish Farmers</h3>
+              <p>Flutter app that helps catfish farmers monitor pond water quality, control automated feeding, and get AI-assisted recommendations. Users sign in with Google or Facebook, and data is stored in Supabase.</p>
+              <ul class="tags"><li>Flutter</li><li>Supabase</li><li>IoT</li><li>AI</li><li>OAuth</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/YOUR-USERNAME/catfish-farmer-app" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">code</span>GitHub Source</a>
+                <a class="muted" href="https://drive.google.com/file/d/1K-knkdsPXEaLHfHSeg4bbIpzECcKMv-J/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">open_in_new</span>Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-category="software">
+            <div class="thumb"><img src="assets/project3.png" alt="Device inventory admin dashboard" loading="lazy"><span class="chip">Software</span></div>
+            <div class="card-body">
+              <h3>Device Inventory Admin Page</h3>
+              <p>Web admin dashboard for tracking feeders and devices, reading and writing Supabase tables with SQL queries.</p>
+              <ul class="tags"><li>JavaScript</li><li>Supabase</li><li>SQL</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/YOUR-USERNAME/device-inventory" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">code</span>GitHub Source</a>
+                <a class="muted" href="https://YOUR-USERNAME.github.io/device-inventory" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">open_in_new</span>Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-category="embedded">
+            <div class="thumb"><img src="assets/project4.png" alt="Feeder device prototype" loading="lazy"><span class="chip">Embedded</span></div>
+            <div class="card-body">
+              <h3>Feeder Device</h3>
+              <p>Digital weighing module with tare and calibration against known weights, printing readings over serial.</p>
+              <ul class="tags"><li>Arduino</li><li>HX711</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/YOUR-USERNAME/feeder-device" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">code</span>GitHub Source</a>
+                <a class="muted" href="https://YOUR-USERNAME.github.io/feeder-device" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">open_in_new</span>Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open source & capstone -->
+    <section id="capstone" class="section lowest">
+      <div class="wrap cap-grid">
+        <div class="reveal">
+          <p class="eyebrow">04 / Open Source &amp; Capstone</p>
+          <h2>CIT 240: Open Source Programming</h2>
+          <p class="sub wide">This portfolio is my final capstone deliverable. It shows open-source licensing, collaborative Git workflows and community-driven development.</p>
+          <div class="spark">
+            <div class="spark-top"><span>Semester commit activity</span><b><span id="commit-count" data-count="142">142</span> commits</b></div>
+            <svg viewBox="0 0 280 48" fill="none" aria-hidden="true"><path class="line" d="M4 40 L36 34 L68 38 L100 22 L132 28 L164 14 L196 18 L228 8 L260 12 L276 6" pathLength="1"/><circle class="end" cx="276" cy="6" r="4"/></svg>
+          </div>
+        </div>
+        <div class="deliver">
+          <article class="item reveal">
+            <span class="ico solid material-symbols-outlined">merge_type</span>
+            <div>
+              <h3>Open source contribution <span class="badge">Merged</span></h3>
+              <p>Replace with your real contribution: what you fixed or added and which project it belongs to.</p>
+              <a href="https://github.com/OWNER/REPO/pull/1" target="_blank" rel="noopener noreferrer">View pull request on GitHub</a>
+            </div>
+          </article>
+          <article class="item reveal">
+            <span class="ico material-symbols-outlined">description</span>
+            <div>
+              <h3>Licensed repositories &amp; CI</h3>
+              <p>Capstone repositories include an open-source license, structured commit history and a complete README.</p>
+              <a href="https://github.com/YOUR-USERNAME/cit240" target="_blank" rel="noopener noreferrer">View course repository</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section low center">
+      <div class="wrap narrow reveal">
+        <p class="eyebrow">05 / Get in Touch</p>
+        <h2>Let's build something together</h2>
+        <p class="sub">Open to software internships, embedded systems projects and open-source collaboration.</p>
+        <div class="btn-row mid">
+          <a class="btn amber" href="mailto:vanmikeylopez@gmail.com"><span class="material-symbols-outlined">mail</span>vanmikeylopez@gmail.com</a>
+          <a class="btn blue" href="https://github.com/zMicky" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">code</span>GitHub</a>
+          <a class="btn white-b" href="https://www.linkedin.com/in/van-michael-lopez" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">work</span>LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>&copy; <span id="year">2026</span> Van Michael Lopez. All rights reserved.</p>
+      <p class="foot-links"><a href="mailto:vanmikeylopez@gmail.com">vanmikeylopez@gmail.com</a><a href="https://github.com/zMicky">GitHub</a><a href="https://www.linkedin.com/in/van-michael-lopez">LinkedIn</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
